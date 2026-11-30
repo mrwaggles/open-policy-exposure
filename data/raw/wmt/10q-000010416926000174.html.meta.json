@@ -1,0 +1,12 @@
+{
+  "doc_id": "wmt/10q-000010416926000174",
+  "source": "SEC EDGAR",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/wmt-20261031.htm",
+  "retrieved_at": "2026-11-30T22:42:02Z",
+  "sha256": "224807deb3939e6755b999d4134245addad7d48d06d7737b82fcf5abe3b2b9ae",
+  "bytes": 1529651,
+  "form": "10-Q",
+  "accession": "0000104169-26-000174",
+  "filing_date": "2026-11-30",
+  "primary_document": "wmt-20261031.htm"
+}

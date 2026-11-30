@@ -111,9 +111,12 @@
       "ticker": "WMT"
     },
     "form": "10-Q",
-    "accession": "0000104169-26-000154",
-    "filing_date": "2026-08-28",
-    "doc_url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/wmt-20260731.htm"
+    "accession": "0000104169-26-000174",
+    "filing_date": "2026-11-30",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/wmt-20261031.htm",
+    "full_chars": 152504,
+    "rf_chars": 844,
+    "lp_chars": 6014
   },
   {
     "company": {
