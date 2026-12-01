@@ -2,7 +2,7 @@
   "doc_id": "wmt/submissions",
   "source": "SEC EDGAR",
   "source_url": "https://data.sec.gov/submissions/CIK0000104169.json",
-  "retrieved_at": "2026-11-30T22:42:01Z",
-  "sha256": "4adf6a72eff96bacda49b03176966b21376434b823004d4b652e82bd4618c66b",
-  "bytes": 158624
+  "retrieved_at": "2026-12-01T22:42:59Z",
+  "sha256": "64f6628c5ed7d3a9c4e26c8f895f655a154a63de660bfae3877d2e60f50dd2a8",
+  "bytes": 158011
 }

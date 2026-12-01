@@ -2,7 +2,7 @@
   "doc_id": "pfe/submissions",
   "source": "SEC EDGAR",
   "source_url": "https://data.sec.gov/submissions/CIK0000078003.json",
-  "retrieved_at": "2026-11-30T22:42:01Z",
-  "sha256": "94f78686c0309554038655d39d897a867c4c8a5fb08922fb05afab93a409d686",
-  "bytes": 145811
+  "retrieved_at": "2026-12-01T22:42:58Z",
+  "sha256": "a96fb06730c8de4afc676b23ecdf6f963921d779b979f68bf9f7c1c4363ca1d5",
+  "bytes": 145943
 }

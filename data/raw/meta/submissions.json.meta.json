@@ -2,7 +2,7 @@
   "doc_id": "meta/submissions",
   "source": "SEC EDGAR",
   "source_url": "https://data.sec.gov/submissions/CIK0001326801.json",
-  "retrieved_at": "2026-11-30T22:41:58Z",
-  "sha256": "fc685a5e4a48b8a838580a41a4b3b2429d00a3906215be2f4694c91ff4927505",
+  "retrieved_at": "2026-12-01T22:42:55Z",
+  "sha256": "591a6cbb7bf7bdf2f806e66e408197bb628a824640b0c91cd55eecc81ec79912",
   "bytes": 157256
 }

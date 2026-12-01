@@ -3,8 +3,8 @@
   "slug": "wec-cra-revocation",
   "source": "Federal Register API",
   "source_url": "https://www.federalregister.gov/documents/2025/05/19/2025-08688/congressional-review-act-revocation-of-waste-emissions-charge-for-petroleum-and-natural-gas-systems",
-  "retrieved_at": "2026-11-30T22:41:34Z",
-  "sha256": "76ee2612dcc481a54f2982ed3bb6fe1990b7dbda05222da130222cc8a18895ac",
+  "retrieved_at": "2026-12-01T22:42:31Z",
+  "sha256": "bf7c36c1fa3f92211d7b997e66ab5fc9ceaa142f3ca8a733933ee162a64aa33a",
   "bytes": 10201,
   "raw_text_sha256": "0bfdce669f2444c1f100a1b77b2accba7a847fe1620abbf00b3f0876c1ef2744",
   "raw_text_bytes": 20323
